@@ -49,3 +49,12 @@ The recovered set contains six native Blender files, totaling 516,415,104 bytes.
 [Provenance and SHA-256 hashes](release-assets/large-scenes-provenance.json) record the original archive paths and the prepared copies. Packed reference pictures were removed, render paths made relative, and native compression enabled. Each file was reopened and object, mesh, vertex, scene and action counts matched before/after. This validates recovery and scene integrity only; expensive rendering, new physics runs and hardware testing were not performed. Two combined robot assembly scenes remain excluded pending provenance review of their embedded robot geometry.
 
 The release remains marked as a prerelease while uploads are incomplete. For interrupted large transfers, the manually dispatched `Assemble recovered release models` workflow checks temporary parts and full-file SHA-256 hashes on a standard public-repository runner, restores native files and removes the transport parts only after all six native files verify. It has no schedule and uses no Actions artifact or cache storage. This is publication tooling, not a robotics experiment. Run `python tools/test_assemble_release.py` for local corruption, path and overwrite checks.
+
+## Early visual iterations and build records
+
+These recovered files extend the historical evidence archive. Their checks verify preserved artifacts; they do not establish new hardware, training or full-scene simulation results. Existing failures and reproduction limits remain applicable.
+
+- [Early visual iterations](EARLY_ITERATIONS.md)
+- [Historical build records and failures](historical-build-records/README.md)
+
+[Recovered historical notes and logs](evidence/recovered-notes/README.md) distinguishes original recorded claims from current validation.
