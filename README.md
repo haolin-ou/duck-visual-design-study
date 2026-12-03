@@ -1,0 +1,33 @@
+# Duck and robot visual design studies
+
+Recovered Blender design iterations: chick exterior, shark-hat plush styling and curved-leg robot concept geometry. These are existing project renders and procedural source scripts, not newly generated evidence. They are visual modelling and pose studies, **not hardware demonstrations or independently validated walking/rolling**.
+
+## Selected existing renders
+
+### Chick exterior
+![Chick exterior](blender_chick/output/chick-with-shark-hat.png)
+
+### Curved-leg mechanism concept
+![Three poses](blender_concept/output/comparison.png)
+
+The concept explores standing, crouching and folded poses. Internal motors are approximate design placeholders; hidden/backside structure was interpretive work based on a supplied perspective reference, not a verified replica.
+
+### Plush iteration
+![Plush version](shark_duck_plush_v2/output/standing.png)
+
+### Refined render
+![Refined version](shark_duck_final/output/standing.png)
+
+These two still poses do not constitute a motion test. Fur curves, materials, scene composition and pose scripting are visible in the local source. No reinforcement-learning or physical load result is claimed.
+
+## Source and reproduction limits
+
+Scripts are retained per original project folder. `source-manifest.json` records original/published hashes and any path sanitization. Some scripts expect source .blend files from earlier iterations or reference images that are not included. This release does not claim end-to-end reconstruction. The original project used Blender 4.5.x; all included Python files parse and all PNG files decode, but builds and expensive renders were not rerun for this release.
+
+The design work followed user-supplied visual references. The original reference artists and licensing were not retained in these folders; no claim of original character/concept authorship or blanket asset license is made. Reference-image files and packed reference imagery are not redistributed here. Included images are project-produced render outputs; they are not the original reference pictures. Missing source .blend files, backup files, unrelated projects and private paths are excluded.
+
+## Inspect the release offline
+
+Run `python verify_assets.py` with Python 3.11 and Pillow to verify manifest hashes, Python syntax and PNG decoding. This verifies the integrity of the recovered files, not design fitness or physics. The source originals remain unchanged.
+
+For separately validated motion and assembly evidence, see [curved-leg walking](https://github.com/haolin-ou/curved-leg-walking-lab) and [shell fitting](https://github.com/haolin-ou/duck-shell-fit-study).
