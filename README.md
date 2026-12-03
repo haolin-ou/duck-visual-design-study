@@ -35,3 +35,9 @@ For separately validated motion and assembly evidence, see [curved-leg walking](
 ## Recovered editable concept files
 
 `models/curved_robot.blend` and `models/robot.glb` were recovered from the original project archive. The Blender scene reopened successfully after making render paths relative and saving with native compression; 1,638 objects, 2 scenes and 11 actions were retained. This is a posed visual concept, not physics validation. The GLB container and its local resource references were checked. See `models/provenance.json` for source/published hashes. No packed reference image or linked external library was found in this Blender scene. Open with Blender 4.5.4 LTS; expensive rendering is optional.
+
+## Additional recovered editable scenes
+
+`recovered-scenes/` contains 2 Blender scenes recovered from the original portfolio archive. Open with Blender 4.5.4 LTS. All reopen after render-path cleanup and native compression; object, mesh, vertex, scene and action counts were retained. These are existing local design/geometry files, not a new physical validation. Any packed reference image removed during preparation is individually listed in `recovered-scenes/provenance.json`; no external linked libraries remain. Original archive entries and hashes are recorded.
+
+The chick exterior and early shark-duck scene are editable visual designs. The original reference-picture datablock was removed from the early shark-duck copy; its mesh data and pose animation remain. These are not physics or hardware footage.
