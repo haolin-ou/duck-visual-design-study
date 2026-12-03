@@ -31,3 +31,7 @@ The design work followed user-supplied visual references. The original reference
 Run `python verify_assets.py` with Python 3.11 and Pillow to verify manifest hashes, Python syntax and PNG decoding. This verifies the integrity of the recovered files, not design fitness or physics. The source originals remain unchanged.
 
 For separately validated motion and assembly evidence, see [curved-leg walking](https://github.com/haolin-ou/curved-leg-walking-lab) and [shell fitting](https://github.com/haolin-ou/duck-shell-fit-study).
+
+## Recovered editable concept files
+
+`models/curved_robot.blend` and `models/robot.glb` were recovered from the original project archive. The Blender scene reopened successfully after making render paths relative and saving with native compression; 1,638 objects, 2 scenes and 11 actions were retained. This is a posed visual concept, not physics validation. The GLB container and its local resource references were checked. See `models/provenance.json` for source/published hashes. No packed reference image or linked external library was found in this Blender scene. Open with Blender 4.5.4 LTS; expensive rendering is optional.
