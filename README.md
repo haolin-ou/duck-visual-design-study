@@ -1,5 +1,7 @@
 # Duck and robot visual design studies
 
+[English README](README.en.md)
+
 Recovered Blender design iterations: chick exterior, shark-hat plush styling and curved-leg robot concept geometry. These are existing project renders and procedural source scripts, not newly generated evidence. They are visual modelling and pose studies, **not hardware demonstrations or independently validated walking/rolling**.
 
 ## Selected existing renders
